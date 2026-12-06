@@ -1,0 +1,7 @@
+condicion,descripcion,lectura_21_pct,lectura_100_pct,baja_21,baja_25,baja_100,tecnica_21,tecnica_25,tecnica_100
+Sin falla,Circuito nominal,21.00,100.00,Si,Si,No,No,No,No
+F1,Celda desconectada,0,0,Si,Si,Si,No,No,No
+F2,Celda agotada (B1 = V(fio2)*0.005/21),10.50,50.00,Si,Si,No,No,No,No
+F3,Rf abierta (1 GOhm),1200,1200,No,No,No,Si,Si,Si
+F4,Rg abierta (1 GOhm),1.00,4.76,Si,Si,Si,No,No,No
+F5,VCC = 9 V,21.00,100.00,Si,No,No,No,No,Si

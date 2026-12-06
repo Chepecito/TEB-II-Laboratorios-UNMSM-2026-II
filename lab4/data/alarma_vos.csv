@@ -1,0 +1,7 @@
+vos_mV,rampa_fio2_act_pct,caso95_t_primera_s,caso95_t_en_alarma_s,nota
+-15,61.50,675.51,2490.72,
+-3,36.30,1544.91,1586.21,se desactiva y reactiva dos veces (sin histeresis)
+0,30.00,,0,no se activa
+3,23.70,,0,no se activa
+15,,,0,no se activa (punto teorico -1.5 %)
+0.7142857,28.50,,0,VOS del grupo (15 mV / 21); en el caso 95 no se activa
