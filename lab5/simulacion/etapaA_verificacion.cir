@@ -1,0 +1,34 @@
+* Etapa A - Verificacion de desempeno de los equipos 1 a 4 y equipos corregidos
+* EQ = 1..4 equipos de la Tabla 4; 5 = equipo 2 corregido; 6 = equipo 3 corregido; 7 = equipo 4 corregido
+.param S=table(EQ,1,10m,2,8.4m,3,10m,4,10m,5,8.4m,6,10m,7,10m)
+.param VOS=table(EQ,1,0,2,0,3,0,4,20m,5,0,6,0,7,0)
+.param VCC=table(EQ,1,12,2,12,3,11.4,4,12,5,12,6,12,7,12)
+.param RF=table(EQ,1,20k,2,20k,3,20k,4,20k,5,24k,6,20k,7,20k)
+.step param EQ 1 7 1
+V1 fio2 0 21
+* --- Modelo del monitor (Guia Lab 5, Tabla 1) ---
+B1 tp1 0 V=V(fio2)*{S}/21
+V_OS inp tp1 {VOS}
+XU1 inp inn vcc vee tp2 level2 Avol=1Meg GBW=10Meg Slew=10Meg ilimit=25m rail=0 Vos=0 phimargin=45 en=0 enk=0 in=0 ink=0 Rin=500Meg
+Rg inn 0 1k
+Rf tp2 inn {RF}
+R3 vcc ref_baja 39k
+R4 ref_baja 0 1k
+XU2 ref_baja tp2 vcc vee alarma_baja level2 Avol=1Meg GBW=10Meg Slew=10Meg ilimit=25m rail=0 Vos=0 phimargin=45 en=0 enk=0 in=0 ink=0 Rin=500Meg
+R5 vcc ref_tec 10k
+R6 ref_tec 0 1k
+XU3 tp2 ref_tec vcc vee alarma_tec level2 Avol=1Meg GBW=10Meg Slew=10Meg ilimit=25m rail=0 Vos=0 phimargin=45 en=0 enk=0 in=0 ink=0 Rin=500Meg
+VCC vcc 0 {VCC}
+VEE vee 0 -12
+.lib UniversalOpAmp2.lib
+* Barrido DC de la FiO2 de referencia; las mediciones del protocolo se leen con .meas
+.dc V1 0 110 0.5
+.meas DC P1_VCC FIND V(vcc) AT 21
+.meas DC P1_VEE FIND V(vee) AT 21
+.meas DC P2_lectura FIND V(tp2)*100 AT 21
+.meas DC P3_lectura FIND V(tp2)*100 AT 100
+.meas DC P4_alarma_25 FIND V(alarma_baja) AT 25
+.meas DC P4_alarma_35 FIND V(alarma_baja) AT 35
+.meas DC P5_alarma_tec FIND V(alarma_tec) AT 100
+* Resultados: View > SPICE Error Log (alarma ~ +VCC = activa, ~ -12 V = inactiva)
+.end

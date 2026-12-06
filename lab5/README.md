@@ -30,13 +30,13 @@ data/equipos.csv                         Parámetros de los equipos 1–4 y corr
 data/celda_tendencia.csv                 Recta ajustada a la señal de la celda y comprobación con S_mín (Tabla 2)
 data/caso95_alarma.csv                   Tiempo en alarma de FiO₂ baja en el caso 95 según S (Tabla 3)
 analysis.py                              Modelo del monitor, S_mín, mes de reemplazo, pérdida tolerada e intervalo de calibración
+simulacion/                              Netlists de LTspice (.cir), caso95_fio2.txt, modelo_monitor.py y figuras/
 docs/informe/informe_laboratorio_5.pdf   Informe final del grupo
 ```
 
 ### Archivos de simulación (LTspice)
 
-Las netlists y el resto de archivos de simulación están en la carpeta compartida de Google Drive:
-**[simulacion – Laboratorio 5](https://drive.google.com/drive/folders/1C7Z7gISqL7gWXq5HmuLnZv3TplGaSxvB?usp=drive_link)**
+Las netlists y el resto de archivos de simulación están en [`simulacion/`](simulacion) (copia también en la [carpeta compartida de Google Drive](https://drive.google.com/drive/folders/1C7Z7gISqL7gWXq5HmuLnZv3TplGaSxvB?usp=drive_link)):
 
 | Archivo | Contenido |
 |---|---|
@@ -46,9 +46,9 @@ Las netlists y el resto de archivos de simulación están en la carpeta comparti
 | `etapaC_busqueda_umbral.cir` | Etapa C, paso 3: S de 8,95 a 8,55 mV en pasos de 0,05 mV |
 | `caso95_fio2.txt` | Registro de FiO₂ del caso 95 (fuente PWL; debe estar junto a las `.cir` de la Etapa C) |
 | `modelo_monitor.py` | Modelo numérico equivalente del monitor en Python |
-| `figuras/` | Gráficas del informe |
+| `figuras/` | Gráficas del informe (esquemático, diagrama de bloques y resultados de las etapas A, B y C) |
 
-Las netlists `.cir` se abren y simulan directamente en LTspice.
+Las netlists `.cir` se abren y simulan directamente en LTspice; los resultados de las `.meas` aparecen en *View > SPICE Error Log*. Las de la Etapa C necesitan `caso95_fio2.txt` en la misma carpeta.
 
 ## Modelo y configuración de la simulación
 

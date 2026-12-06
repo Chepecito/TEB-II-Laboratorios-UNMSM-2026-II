@@ -1,0 +1,23 @@
+* Etapa B - Comprobacion de Smin: lectura en aire con RF = 30 kOhm
+* Smin = 0.21/31 V = 6.774 mV ; segundo punto Smin - 0.3 mV = 6.474 mV
+.param VOS=0 VCC=12 RF=30k
+.step param S list 6.774m 6.474m
+V1 fio2 0 21
+* --- Modelo del monitor (Guia Lab 5, Tabla 1) ---
+B1 tp1 0 V=V(fio2)*{S}/21
+V_OS inp tp1 {VOS}
+XU1 inp inn vcc vee tp2 level2 Avol=1Meg GBW=10Meg Slew=10Meg ilimit=25m rail=0 Vos=0 phimargin=45 en=0 enk=0 in=0 ink=0 Rin=500Meg
+Rg inn 0 1k
+Rf tp2 inn {RF}
+R3 vcc ref_baja 39k
+R4 ref_baja 0 1k
+XU2 ref_baja tp2 vcc vee alarma_baja level2 Avol=1Meg GBW=10Meg Slew=10Meg ilimit=25m rail=0 Vos=0 phimargin=45 en=0 enk=0 in=0 ink=0 Rin=500Meg
+R5 vcc ref_tec 10k
+R6 ref_tec 0 1k
+XU3 tp2 ref_tec vcc vee alarma_tec level2 Avol=1Meg GBW=10Meg Slew=10Meg ilimit=25m rail=0 Vos=0 phimargin=45 en=0 enk=0 in=0 ink=0 Rin=500Meg
+VCC vcc 0 {VCC}
+VEE vee 0 -12
+.lib UniversalOpAmp2.lib
+.dc V1 0 100 0.5
+.meas DC lectura_aire FIND V(tp2)*100 AT 21
+.end
