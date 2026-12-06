@@ -1,0 +1,8 @@
+equipo,S_mV,VOS_mV,VCC_V,RF_kohm,P1_vcc_V,P1_vee_V,P2_lectura21_pct,P3_lectura100_pct,lectura25_pct,lectura35_pct,P4_alarma25,P4_alarma35,P5_alarma_tec100,accion
+1,10,0,12,20,12.00,-12.00,21.00,100.0,25.0,35.0,Activa,Inactiva,Inactiva,No requiere
+2,8.4,0,12,20,12.00,-12.00,17.64,84.00,21.0,29.4,Activa,Activa,Inactiva,Calibracion de ganancia (RF = 24 kOhm)
+3,10,0,11.4,20,11.40,-12.00,21.00,100.0,25.0,35.0,Activa,Inactiva,Inactiva,Ajuste de la fuente (VCC = 12 V)
+4,10,20,12,20,12.00,-12.00,63.00,142.0,67.0,77.0,Inactiva,Inactiva,Activa,Reemplazo de U1 (VOS = 0)
+2 corregido,8.4,0,12,24,12.00,-12.00,21.00,100.0,25.0,35.0,Activa,Inactiva,Inactiva,Cumple todo
+3 corregido,10,0,12,20,12.00,-12.00,21.00,100.0,25.0,35.0,Activa,Inactiva,Inactiva,Cumple todo
+4 corregido,10,0,12,20,12.00,-12.00,21.00,100.0,25.0,35.0,Activa,Inactiva,Inactiva,Cumple todo

@@ -1,0 +1,8 @@
+parametro,valor,unidad
+ordenada_recta,10.005,mV
+pendiente_recta,-0.1341,mV/mes
+R2,0.9986,
+RF_max,30,kOhm
+Rg,1,kOhm
+lectura_aire_S_min_sim,21.00,%
+lectura_aire_S_min_menos_0.3mV_sim,20.07,%

@@ -14,7 +14,7 @@ Este repositorio reunirá todos los laboratorios del curso **Taller de Equipos B
 | 2 | Caracterización de un sensor de presión manométrica con la Ley de Boyle (MPS20N0040D-D + HX710B + ESP32) | [`lab2`](lab2) | Completado |
 | 3 | Canal de medición de oxígeno de una máquina de anestesia (celda de O₂ simulada con ESP32 y amplificador TL084N) | [`lab3`](lab3) | Completado |
 | 4 | Verificación del sistema de alarmas de un monitor de O₂ mediante simulación (LTspice: offset, caso clínico real y fallas) | [`lab4`](lab4) | Completado |
-| 5 | Por definir | [`lab5`](lab5) | En preparación |
+| 5 | Mantenimiento preventivo y predictivo de un monitor de O₂ mediante simulación (LTspice: protocolo de verificación, tendencia de la celda e intervalo de calibración) | [`lab5`](lab5) | Completado |
 
 ## Organización de cada laboratorio
 
