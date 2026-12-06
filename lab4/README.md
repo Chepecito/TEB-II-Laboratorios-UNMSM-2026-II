@@ -34,7 +34,21 @@ analysis.py                              Umbrales, diferencias banco–simulaci�
 docs/informe/informe_laboratorio_4.pdf   Informe final del grupo
 ```
 
-> **Pendiente:** el informe (Tabla M2) indica una carpeta `simulacion/` con los esquemáticos de LTspice (`Lab4_EtapaA.asc`, `Lab4_EtapaB_rampa.asc`, `Lab4_EtapaB_caso95.asc`, `Lab4_EtapaC_fallas.asc`), el registro `caso95_fio2.txt`, las configuraciones `.plt` y los registros `.log`. Esos archivos todavía no se han subido al repositorio.
+### Archivos de simulación (LTspice)
+
+Los esquemáticos y resultados de LTspice están en la carpeta compartida de Google Drive:
+**[LABO4 – Archivos de simulación](https://drive.google.com/drive/folders/1KIZdNfS-zjT0WffzV83xNGxfBHWHqcwZ?usp=drive_link)**
+
+| Archivo | Contenido |
+|---|---|
+| `LAB4_TBII_ETAPA A.asc` | Etapa A: barrido DC de V1 con V_OS = 0 y +0,71 mV (Tabla 1) |
+| `LAB4_TBII_ETAPA B.asc` | Etapa B: rampa de FiO₂ y caso 95 con los seis valores de V_OS (Tabla 2) |
+| `LAB4_TBII_ETAPA C.asc` (+ `.net`) | Etapa C: condición sin falla y fallas F1–F5 (Tabla 3) |
+| `*.log` | Salida de LTspice (SPICE Output Log) con los resultados de las directivas `.meas` |
+| `*.raw`, `*.op.raw` | Formas de onda y punto de operación generados por LTspice |
+| `LAB4_TBII.asc / .log / .raw` | Archivo de prueba inicial |
+
+Para reproducir un resultado, descarga la carpeta, abre el `.asc` de la etapa en LTspice y ejecuta la simulación. La Etapa B necesita además el registro `caso95_fio2.txt` (caso 95 de VitalDB, entregado por la docente) en la misma carpeta que el `.asc`.
 
 ## Modelo en LTspice
 
