@@ -31,24 +31,23 @@ data/tp2_etapa_a.csv                     TP2 teórico, simulado (VOS = 0 y VOS d
 data/alarma_vos.csv                      Punto de activación en la rampa y tiempos en el caso 95 según VOS (Tabla 2)
 data/fallas.csv                          Lecturas y estado de las alarmas sin falla y con F1–F5 (Tabla 3)
 analysis.py                              Umbrales, diferencias banco–simulación, FiO₂_act teórico y efecto de las fallas
+simulacion/                              Esquemáticos, netlist, registros y formas de onda de LTspice, y caso95_fio2.txt
 docs/informe/informe_laboratorio_4.pdf   Informe final del grupo
 ```
 
 ### Archivos de simulación (LTspice)
 
-Los esquemáticos y resultados de LTspice están en la carpeta compartida de Google Drive:
-**[LABO4 – Archivos de simulación](https://drive.google.com/drive/folders/1KIZdNfS-zjT0WffzV83xNGxfBHWHqcwZ?usp=drive_link)**
+Los archivos de LTspice están en [`simulacion/`](simulacion) (copia también en la [carpeta compartida de Google Drive](https://drive.google.com/drive/folders/1KIZdNfS-zjT0WffzV83xNGxfBHWHqcwZ?usp=drive_link)). Cada esquemático guarda la última condición simulada; para obtener las demás filas de las tablas se cambian a mano los valores de V_OS, V1, B1, VCC, Rf o Rg.
 
-| Archivo | Contenido |
+| Archivo | Contenido (último estado guardado) |
 |---|---|
-| `LAB4_TBII_ETAPA A.asc` | Etapa A: barrido DC de V1 con V_OS = 0 y +0,71 mV (Tabla 1) |
-| `LAB4_TBII_ETAPA B.asc` | Etapa B: rampa de FiO₂ y caso 95 con los seis valores de V_OS (Tabla 2) |
-| `LAB4_TBII_ETAPA C.asc` (+ `.net`) | Etapa C: condición sin falla y fallas F1–F5 (Tabla 3) |
-| `*.log` | Salida de LTspice (SPICE Output Log) con los resultados de las directivas `.meas` |
-| `*.raw`, `*.op.raw` | Formas de onda y punto de operación generados por LTspice |
-| `LAB4_TBII.asc / .log / .raw` | Archivo de prueba inicial |
+| `LAB4_TBII_ETAPA A.asc` (+ `.log`, `.raw`, `.op.raw`) | Monitor completo con V1 = caso 95 (`PWL file=caso95_fio2.txt`), V_OS = +15 mV, VCC = 12 V, `.tran 0 3600 0 1` |
+| `LAB4_TBII_ETAPA B.asc` | Igual que el anterior con V_OS = −15 mV |
+| `LAB4_TBII_ETAPA C.asc` (+ `.net`, `.log`, `.raw`, `.op.raw`) | Etapa C de fallas: V1 = 100 % (DC), celda agotada (B1 = V(fio2)·0,005/21) y VCC = 9 V |
+| `LAB4_TBII.asc` (+ `.log`, `.raw`) | Archivo de prueba inicial (esquemático vacío) |
+| `caso95_fio2.txt` | Registro de FiO₂ del caso 95 de VitalDB (504 muestras, una cada 7 s); debe estar en la misma carpeta que los `.asc` |
 
-Para reproducir un resultado, descarga la carpeta, abre el `.asc` de la etapa en LTspice y ejecuta la simulación. La Etapa B necesita además el registro `caso95_fio2.txt` (caso 95 de VitalDB, entregado por la docente) en la misma carpeta que el `.asc`.
+Para reproducir un resultado, abre el `.asc` en LTspice con `caso95_fio2.txt` en la misma carpeta, ajusta los valores de la condición que quieras y ejecuta la simulación.
 
 ## Modelo en LTspice
 
