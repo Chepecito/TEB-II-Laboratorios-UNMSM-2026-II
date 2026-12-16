@@ -1,0 +1,24 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\AMD\Documents\LTspice\Lab6_TEB_II\Lab6_EtapaA4_360J.net
+Start Time: Mon Dec 14 19:00:33 2026
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.405 seconds.
+Total iterations: 80064
+
+Files loaded:
+C:\Users\AMD\Documents\LTspice\Lab6_TEB_II\Lab6_EtapaA4_360J.net
+
+ipico: MAX(I(RL))=54.612487793 FROM 0.001 TO 0.04
+vpico: MAX(V(P))=2730.62451172 FROM 0.001 TO 0.04
+imin: MIN(I(RL))=-0.5356772542 FROM 0.001 TO 0.04
+t10abs: I(RL)=0.1*Ipico AT 0.00672245277491
+t10_ms: (t10abs-1m)*1000=5.72245277491
+eent: INTEG(V(P)*I(RL))=359.940006525 FROM 0.001 TO 0.04
+v0_v: V0=4768.31648543
+ealm: 0.5*C*V0**2=432
+error_pct: 100*(Eent-E)/E=-0.0166648542031

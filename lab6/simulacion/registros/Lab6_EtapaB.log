@@ -1,0 +1,105 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\AMD\Documents\LTspice\Lab6_TEB_II\Lab6_EtapaB.net
+Start Time: Mon Dec 14 19:02:25 2026
+
+.step rlv=25
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step rlv=50
+Direct Newton iteration succeeded in finding operating point.
+
+.step rlv=75
+Direct Newton iteration succeeded in finding operating point.
+
+.step rlv=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step rlv=125
+Direct Newton iteration succeeded in finding operating point.
+
+.step rlv=150
+Direct Newton iteration succeeded in finding operating point.
+
+.step rlv=175
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 2.298 seconds.
+Total iterations: 80064
+
+Files loaded:
+C:\Users\AMD\Documents\LTspice\Lab6_TEB_II\Lab6_EtapaB.net
+
+
+Measurement: ipico
+  step	MAX(I(RL))	FROM	TO
+     1	54.421043396	0.001	0.04
+     2	40.705745697	0.001	0.04
+     3	32.3230056763	0.001	0.04
+     4	26.7139816284	0.001	0.04
+     5	22.7169284821	0.001	0.04
+     6	19.7337093353	0.001	0.04
+     7	17.4269962311	0.001	0.04
+
+Measurement: vpico
+  step	MAX(V(P))	FROM	TO
+     1	1360.52612305	0.001	0.04
+     2	2035.28723145	0.001	0.04
+     3	2424.2253418	0.001	0.04
+     4	2671.39819336	0.001	0.04
+     5	2839.6159668	0.001	0.04
+     6	2960.05639648	0.001	0.04
+     7	3049.72436523	0.001	0.04
+
+Measurement: imin
+  step	MIN(I(RL))	FROM	TO
+     1	-9.63871002197	0.001	0.04
+     2	-0.399270266294	0.001	0.04
+     3	3.55764700544e-06	0.001	0.04
+     4	3.55764677806e-06	0.001	0.04
+     5	3.55764677806e-06	0.001	0.04
+     6	3.55764677806e-06	0.001	0.04
+     7	3.55764655069e-06	0.001	0.04
+
+Measurement: t10abs
+  step	I(RL)=0.1*Ipico
+     1	0.00556279049191
+     2	0.00672245278024
+     3	0.00888904051639
+     4	0.0111722298519
+     5	0.0133909688126
+     6	0.015582000314
+     7	0.0177611944532
+
+Measurement: t10_ms
+  step	(t10abs-1m)*1000
+     1	4.56279049191
+     2	5.72245278024
+     3	7.88904051639
+     4	10.1722298519
+     5	12.3909688126
+     6	14.582000314
+     7	16.7611944532
+
+Measurement: eent
+  step	INTEG(V(P)*I(RL))	FROM	TO
+     1	171.379604018	0.001	0.04
+     2	199.966670003	0.001	0.04
+     3	211.739793188	0.001	0.04
+     4	218.16198294	0.001	0.04
+     5	222.205740501	0.001	0.04
+     6	224.985592179	0.001	0.04
+     7	227.012290633	0.001	0.04
+
+Measurement: v0_v
+  step	V0
+     1	3554.09326655
+     2	3554.09326655
+     3	3554.09326655
+     4	3554.09326655
+     5	3554.09326655
+     6	3554.09326655
+     7	3554.09326655

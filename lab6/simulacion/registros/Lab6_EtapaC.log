@@ -1,0 +1,65 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\AMD\Documents\LTspice\Lab6_TEB_II\Lab6_EtapaC.net
+Start Time: Mon Dec 14 19:04:18 2026
+
+.step eq=1
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step eq=2
+Direct Newton iteration succeeded in finding operating point.
+
+.step eq=3
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 0.956 seconds.
+Total iterations: 80064
+
+Files loaded:
+C:\Users\AMD\Documents\LTspice\Lab6_TEB_II\Lab6_EtapaC.net
+
+
+Measurement: ipico
+  step	MAX(I(RL))	FROM	TO
+     1	40.705745697	0.001	0.04
+     2	39.8727798462	0.001	0.04
+     3	35.2462463379	0.001	0.04
+
+Measurement: vpico
+  step	MAX(V(P))	FROM	TO
+     1	2035.28723145	0.001	0.04
+     2	1993.63891602	0.001	0.04
+     3	1762.31237793	0.001	0.04
+
+Measurement: imin
+  step	MIN(I(RL))	FROM	TO
+     1	-0.399270266294	0.001	0.04
+     2	-0.747011899948	0.001	0.04
+     3	6.22916331849e-08	0.001	0.04
+
+Measurement: t10abs
+  step	I(RL)=0.1*Ipico
+     1	0.00672245278024
+     2	0.00623286827881
+     3	0.00796310104504
+
+Measurement: t10_ms
+  step	(t10abs-1m)*1000
+     1	5.72245278024
+     2	5.23286827881
+     3	6.96310104504
+
+Measurement: eent
+  step	INTEG(V(P)*I(RL))	FROM	TO
+     1	199.966670003	0.001	0.04
+     2	179.970003047	0.001	0.04
+     3	159.978668047	0.001	0.04
+
+Measurement: error_pct
+  step	100*(Eent-E)/E
+     1	-0.0166649985414
+     2	-10.0149984764
+     3	-20.0106659766

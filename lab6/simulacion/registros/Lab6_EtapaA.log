@@ -1,0 +1,137 @@
+LTspice 26.1.1 for Windows
+Circuit: C:\Users\AMD\Documents\LTspice\Lab6_TEB_II\Lab6_EtapaA.net
+Start Time: Mon Dec 14 18:58:22 2026
+
+.step paso=1 e=50
+solver = Normal
+Maximum thread count: 4
+tnom = 27
+temp = 27
+method = trap
+Direct Newton iteration succeeded in finding operating point.
+
+.step paso=3 e=50
+Direct Newton iteration succeeded in finding operating point.
+
+.step paso=1 e=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step paso=3 e=100
+Direct Newton iteration succeeded in finding operating point.
+
+.step paso=1 e=200
+Direct Newton iteration succeeded in finding operating point.
+
+.step paso=3 e=200
+Direct Newton iteration succeeded in finding operating point.
+
+.step paso=1 e=360
+Direct Newton iteration succeeded in finding operating point.
+
+.step paso=3 e=360
+Direct Newton iteration succeeded in finding operating point.
+Total elapsed time: 2.252 seconds.
+Total iterations: 80064
+
+Files loaded:
+C:\Users\AMD\Documents\LTspice\Lab6_TEB_II\Lab6_EtapaA.net
+
+
+Measurement: ipico
+  step	MAX(I(RL))	FROM	TO
+     1	18.5795459747	0.001	0.04
+     2	20.3528728485	0.001	0.04
+     3	26.2754459381	0.001	0.04
+     4	28.7833080292	0.001	0.04
+     5	37.1590919495	0.001	0.04
+     6	40.705745697	0.001	0.04
+     7	49.8541526794	0.001	0.04
+     8	54.612487793	0.001	0.04
+
+Measurement: vpico
+  step	MAX(V(P))	FROM	TO
+     1	928.977294922	0.001	0.04
+     2	1017.64361572	0.001	0.04
+     3	1313.77233887	0.001	0.04
+     4	1439.16540527	0.001	0.04
+     5	1857.95458984	0.001	0.04
+     6	2035.28723145	0.001	0.04
+     7	2492.70776367	0.001	0.04
+     8	2730.62451172	0.001	0.04
+
+Measurement: imin
+  step	MIN(I(RL))	FROM	TO
+     1	-0.182241111994	0.001	0.04
+     2	-0.199635133147	0.001	0.04
+     3	-0.257727861404	0.001	0.04
+     4	-0.282326728106	0.001	0.04
+     5	-0.364482223988	0.001	0.04
+     6	-0.399270266294	0.001	0.04
+     7	-0.489004224539	0.001	0.04
+     8	-0.5356772542	0.001	0.04
+
+Measurement: t10abs
+  step	I(RL)=0.1*Ipico
+     1	0.00672245278352
+     2	0.00672245278024
+     3	0.00672245280925
+     4	0.0067224527644
+     5	0.00672245278352
+     6	0.00672245278024
+     7	0.00672245278654
+     8	0.00672245277491
+
+Measurement: t10_ms
+  step	(t10abs-1m)*1000
+     1	5.72245278352
+     2	5.72245278024
+     3	5.72245280925
+     4	5.7224527644
+     5	5.72245278352
+     6	5.72245278024
+     7	5.72245278654
+     8	5.72245277491
+
+Measurement: eent
+  step	INTEG(V(P)*I(RL))	FROM	TO
+     1	41.6597229424	0.001	0.04
+     2	49.9916675007	0.001	0.04
+     3	83.3194459713	0.001	0.04
+     4	99.9833350848	0.001	0.04
+     5	166.63889177	0.001	0.04
+     6	199.966670003	0.001	0.04
+     7	299.95000524	0.001	0.04
+     8	359.940006525	0.001	0.04
+
+Measurement: v0_v
+  step	V0
+     1	1622.21421131
+     2	1777.04663328
+     3	2294.15733871
+     4	2513.12344975
+     5	3244.42842262
+     6	3554.09326655
+     7	4352.85750066
+     8	4768.31648543
+
+Measurement: ealm
+  step	0.5*C*V0**2
+     1	50
+     2	60
+     3	100
+     4	120
+     5	200
+     6	240
+     7	360
+     8	432
+
+Measurement: error_pct
+  step	100*(Eent-E)/E
+     1	-16.6805541152
+     2	-0.0166649985414
+     3	-16.6805540287
+     4	-0.0166649152008
+     5	-16.6805541152
+     6	-0.0166649985414
+     7	-16.6805540999
+     8	-0.0166648542031
