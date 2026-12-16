@@ -15,6 +15,7 @@ Este repositorio reunirá todos los laboratorios del curso **Taller de Equipos B
 | 3 | Canal de medición de oxígeno de una máquina de anestesia (celda de O₂ simulada con ESP32 y amplificador TL084N) | [`lab3`](lab3) | Completado |
 | 4 | Verificación del sistema de alarmas de un monitor de O₂ mediante simulación (LTspice: offset, caso clínico real y fallas) | [`lab4`](lab4) | Completado |
 | 5 | Mantenimiento preventivo y predictivo de un monitor de O₂ mediante simulación (LTspice: protocolo de verificación, tendencia de la celda e intervalo de calibración) | [`lab5`](lab5) | Completado |
+| 6 | Verificación de la descarga de un desfibrilador monofásico mediante simulación (LTspice: energía entregada, impedancia del paciente y estado de tres equipos) | [`lab6`](lab6) | Completado |
 
 ## Organización de cada laboratorio
 
